@@ -13,7 +13,8 @@ person is answering.
 * **Latency budget under 500 ms** from the player finishing a sentence to the NPC replying, across speech recognition, language model and synthesis.
 * **Adaptive voice activity detection** that copes with noisy, changing environments and decides when the player has really stopped talking.
 * **LLM dialogue orchestration** that keeps characters in role and consistent with the scenario.
-* **Procedural quest generation** driven by the same language-model stack.
+* **Multi-agent quest system**, built from scratch, with procedural quest generation driven by the same language-model stack. It adapts to the player's speech and uses branching dialogue to emulate real conversations.
+* **Questmaster**, a master agent that adapts to the environment and helps make it more responsive.
 * **Distributed backend and deployment**, including model selection, retrieval, cloud services and latency optimisation, delivered end to end.
 
 I later reused the same building blocks (voice pipelines, RAG, agent orchestration) in independent projects.
